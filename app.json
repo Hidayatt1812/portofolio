@@ -4,7 +4,7 @@
     "slug": "portofolio",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/public/logo-profile/logo_MHT_sacred_geometry.svg",
     "scheme": "portofolio",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -23,7 +23,7 @@
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/public/logo-profile/logo_MHT_sacred_geometry.svg"
     },
     "plugins": [
       "expo-router",
@@ -39,6 +39,9 @@
           }
         }
       ]
+    ],
+    "assetBundlePatterns": [
+      "**/*"
     ],
     "experiments": {
       "typedRoutes": true,

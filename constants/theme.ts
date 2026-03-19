@@ -1,53 +1,84 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
-import { Platform } from 'react-native';
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
-
+// Palette mirrors mht-three.vercel.app — dark gray + blue accent
 export const Colors = {
+  // Primary blue (Tailwind blue-600)
+  primary: '#2563EB',
+  primaryLight: '#3B82F6',
+  primaryDark: '#1D4ED8',
+  secondary: '#0EA5E9',
+  accent: '#06B6D4',
+  gold: '#F59E0B',
+  success: '#10B981',
+  danger: '#EF4444',
+
+  // Backgrounds (Tailwind gray-950 → gray-800)
+  background: '#030712',   // ~gray-950
+  surface: '#111827',      // gray-900
+  card: '#1F2937',         // gray-800
+  cardBorder: '#374151',   // gray-700
+  overlay: 'rgba(37,99,235,0.10)',
+
+  // Text (Tailwind gray scale)
+  textPrimary: '#F3F4F6',   // gray-100
+  textSecondary: '#D1D5DB', // gray-300
+  textMuted: '#9CA3AF',     // gray-400
+  textDim: '#6B7280',       // gray-500
+
+  // Tab bar
+  tabBar: '#0B0F1A',
+  tabBarBorder: '#1F2937',
+
+  // Accent colors per skill category / project
+  blue: '#2563EB',
+  cyan: '#06B6D4',
+  emerald: '#10B981',
+  amber: '#F59E0B',
+  rose: '#F43F5E',
+  violet: '#7C3AED',
+  orange: '#F97316',
+
+  // Legacy compat for useThemeColor hook
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: '#F3F4F6',
+    background: '#030712',
+    tint: '#2563EB',
+    icon: '#9CA3AF',
+    tabIconDefault: '#6B7280',
+    tabIconSelected: '#2563EB',
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: '#F3F4F6',
+    background: '#030712',
+    tint: '#2563EB',
+    icon: '#9CA3AF',
+    tabIconDefault: '#6B7280',
+    tabIconSelected: '#2563EB',
   },
 };
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+// Inter font family constants — use these in StyleSheet for explicit weight control
+export const Fonts = {
+  thin: 'Inter_300Light',
+  regular: 'Inter_400Regular',
+  medium: 'Inter_500Medium',
+  semiBold: 'Inter_600SemiBold',
+  bold: 'Inter_700Bold',
+  extraBold: 'Inter_800ExtraBold',
+  black: 'Inter_900Black',
+};
+
+export const Spacing = {
+  xs: 4,
+  sm: 8,
+  md: 16,
+  lg: 24,
+  xl: 32,
+  xxl: 48,
+};
+
+export const Radius = {
+  sm: 6,
+  md: 10,
+  lg: 14,
+  xl: 20,
+  full: 9999,
+};

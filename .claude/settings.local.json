@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /d/Coding/app-mobile/portofolio -not -path */node_modules/* -not -path */.git/* -not -path */.expo/* -type f)",
+      "WebFetch(domain:mht-three.vercel.app)",
+      "Bash(find d:/Coding/app-mobile/portofolio -name *.jpg -o -name *.jpeg -o -name *.png -o -name *.webp)",
+      "Bash(npx tsc:*)",
+      "Bash(npx expo:*)",
+      "Bash(node_modules/.bin/tsc --noEmit --skipLibCheck)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(node_modules/.bin/eslint app/ data/ --ext .tsx,.ts)",
+      "Bash(ls -la \"d:\\\\Coding\\\\app-mobile\\\\portofolio\\\\assets\\\\public\\\\profile\"\" 2>/dev/null || echo \"Directory not found or empty \")"
+    ]
+  }
+}
